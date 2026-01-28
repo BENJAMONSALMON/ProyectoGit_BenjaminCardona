@@ -1,0 +1,1 @@
+Primera actividad de el curso de TICS, documentando paso a paso el procedimiento que se llevo a cabo.
